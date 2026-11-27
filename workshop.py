@@ -49,7 +49,7 @@ train_dataset = HeartFailureDataset(dataset_filepath, train_rows)
 val_dataset = HeartFailureDataset(dataset_filepath, val_rows)
 test_dataset = HeartFailureDataset(dataset_filepath, test_rows)
 
-batch_size = 2
+batch_size = 1
 
 train_loader = torch.utils.data.DataLoader(train_dataset, batch_size=batch_size, shuffle=True)
 val_loader = torch.utils.data.DataLoader(val_dataset, batch_size=len(val_rows), shuffle=False)
