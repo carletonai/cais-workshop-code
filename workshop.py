@@ -38,8 +38,8 @@ class HeartFailureNetwork(torch.nn.Module):
         x = self.fc1(x)
         return x
 
-# Create dataset instances
-dataset_filepath = r"/home/jeremy/cais-workshop-hth-iii/heart_failure_clinical_records_dataset.csv"
+#update this
+dataset_filepath = r"your_file_path_here"
 
 train_rows = range(0, 200)
 val_rows = range(200, 250)
